@@ -30,6 +30,8 @@ export default function Filmography({ filmography, onViewAll }) {
               <img
                 src={item.posterSrc}
                 alt={item.title}
+                loading="lazy"
+                decoding="async"
                 className="poster-card__img"
               />
               <div className="poster-card__scrim" />

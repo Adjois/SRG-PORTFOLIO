@@ -32,12 +32,12 @@ export const actorData = {
   },
 
   hero: {
-    portraitSrc: '/images/1.56.1_1.56.1.png',
+    portraitSrc: '/images/hero-night.jpg',
     portraitAlt: 'Shrikanth Ganesh — Night rain film still',
   },
 
   about: {
-    photoSrc: '/images/1.21.1_1.21.1.png',
+    photoSrc: '/images/still-smile.jpg',
     photoAlt: 'Shrikanth Ganesh — Candid smiling portrait',
     heading: 'Shrikanth Ganesh',
     paragraphs: [
@@ -85,7 +85,7 @@ export const actorData = {
       year: '2025',
       role: 'ADA Marcus Bell (Recurring)',
       directorOrVenue: 'Dir. Hannah Reid · Meridian / AMC+',
-      posterSrc: '/images/1.65.2_1.65.2 (1).png',
+      posterSrc: '/images/still-rain.jpg',
     },
     {
       title: 'The Glass Ledger',
@@ -101,7 +101,7 @@ export const actorData = {
       year: '2023',
       role: 'Henryk (Principal)',
       directorOrVenue: 'Dir. Sofia Lindqvist · Official Selection, BFI',
-      posterSrc: '/images/1.15.1_1.15.1.png',
+      posterSrc: '/images/still-suit.jpg',
     },
     {
       title: 'A Quiet Measure',
@@ -182,13 +182,13 @@ export const actorData = {
     },
     {
       id: 'g-2',
-      src: '/images/1.15.1_1.15.1.png',
+      src: '/images/still-suit.jpg',
       title: 'Boardroom Character Study',
       caption: 'Tailored suit film still',
     },
     {
       id: 'g-3',
-      src: '/images/1.21.1_1.21.1.png',
+      src: '/images/still-smile.jpg',
       title: 'Warm Dialogue Close-Up',
       caption: 'Natural light feature frame',
     },
@@ -206,13 +206,13 @@ export const actorData = {
     },
     {
       id: 'g-6',
-      src: '/images/1.56.1_1.56.1.png',
+      src: '/images/hero-night.jpg',
       title: 'Widescreen Night Scene',
       caption: '2.39:1 cinema production still',
     },
     {
       id: 'g-7',
-      src: '/images/1.65.2_1.65.2 (1).png',
+      src: '/images/still-rain.jpg',
       title: 'Rain Window Study',
       caption: 'Intimate vehicle scene frame',
     },
@@ -220,7 +220,7 @@ export const actorData = {
 
   showreel: {
     embedUrl: '',
-    posterSrc: '/images/1.65.2_1.65.2 (1).png',
+    posterSrc: '/images/still-rain.jpg',
     label: 'Watch My Showreel',
     duration: '02:14',
     title: '2026 Dramatic & Theatrical Showreel',

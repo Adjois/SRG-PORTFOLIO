@@ -42,7 +42,13 @@ export default function GalleryAndReel({
                 className={`bento-tile ${idx === 0 ? 'bento-tile--lead' : ''}`}
                 onClick={() => onOpenGalleryAt(idx)}
               >
-                <img src={item.src} alt={item.title} className="bento-tile__img" />
+                <img
+                  src={item.src}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                  className="bento-tile__img"
+                />
               </button>
             ))}
           </div>
@@ -66,6 +72,8 @@ export default function GalleryAndReel({
             <img
               src={showreel.posterSrc}
               alt={showreel.title}
+              loading="lazy"
+              decoding="async"
               className="reel-card__img"
             />
             <div className="reel-card__scrim" />

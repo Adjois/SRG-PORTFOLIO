@@ -101,9 +101,11 @@ export default function AwardsAndConnect({ awards, onOpenContact }) {
 
         <div id="contact" className="connect-banner">
           <img
-            src="/images/1.15.1_1.15.1.png"
+            src="/images/still-suit.jpg"
             alt=""
             aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="connect-banner__bg"
           />
           <div className="connect-banner__scrim" />
