@@ -1,13 +1,12 @@
 import { useState } from 'react';
-import { Film, Instagram, Mail, Menu, Moon, Sun, X, Youtube } from 'lucide-react';
+import { Film, Instagram, Mail, Menu, X, Youtube } from 'lucide-react';
 
 /**
- * Reference-matched top navigation: spaced serif brand on the left,
- * centered section links, and social icons + Light/Dark mood toggle on the right.
+ * Top navigation: spaced cinema brand on the left,
+ * centered section links, and social icon strip on the right.
  */
-export default function Navbar({ profile, theme, onToggleTheme }) {
+export default function Navbar({ profile }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const isLight = theme === 'light';
 
   const navItems = [
     { label: 'Home', href: '#top', active: true },
@@ -55,22 +54,6 @@ export default function Navbar({ profile, theme, onToggleTheme }) {
               <Mail size={14} aria-hidden="true" />
             </a>
           </div>
-
-          <button
-            type="button"
-            className="mood-toggle"
-            onClick={onToggleTheme}
-            aria-label={isLight ? 'Switch to dark mode' : 'Switch to light mode'}
-            aria-pressed={isLight}
-            title={isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
-          >
-            {isLight ? (
-              <Moon size={13} aria-hidden="true" />
-            ) : (
-              <Sun size={13} aria-hidden="true" />
-            )}
-            <span>{isLight ? 'Dark' : 'Light'}</span>
-          </button>
 
           <button
             type="button"

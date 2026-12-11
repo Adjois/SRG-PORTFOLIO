@@ -35,24 +35,9 @@ export default function App() {
   const [galleryIndex, setGalleryIndex] = useState(null);
   const [creditsOpen, setCreditsOpen] = useState(false);
   const [contactOpen, setContactOpen] = useState(false);
-  const [theme, setTheme] = useState(() => {
-    try {
-      return localStorage.getItem('srg-theme') || 'dark';
-    } catch {
-      return 'dark';
-    }
-  });
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    try {
-      localStorage.setItem('srg-theme', theme);
-    } catch {
-      // Ignore storage errors in restricted contexts
-    }
-  }, [theme]);
-
-  useEffect(() => {
+    document.documentElement.removeAttribute('data-theme');
     const sections = document.querySelectorAll('.cinema-section');
     if (!('IntersectionObserver' in window)) {
       sections.forEach((el) => el.classList.add('is-visible'));
@@ -73,13 +58,9 @@ export default function App() {
     return () => observer.disconnect();
   }, []);
 
-  const toggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
-  };
-
   return (
     <>
-      <Navbar profile={profile} theme={theme} onToggleTheme={toggleTheme} />
+      <Navbar profile={profile} />
 
       <main>
         <Hero
